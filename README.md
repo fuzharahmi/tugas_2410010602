@@ -12,7 +12,7 @@ Tugas UTS Pemrograman Berbasis Objek 2: aplikasi Java (NetBeans) yang terhubung 
 |**File**|**Fungsi**|
 |-|-|
 |`ConfigDB.java`|Koneksi ke database|
-|`dbcrud.java`|Proses CRUD (Statement, ResultSet, PreparedStatement)|
+|`Dbcrud.java`|Proses CRUD (Statement, ResultSet, PreparedStatement)|
 |`FrameCrud.java`|Form CRUD yang dipakai semua tabel|
 |`Main.java`|Menu utama (Kategori, Objek Wisata, Galeri, User, Pesan)|
 |`pariwisata\_2410010602.sql`|Database dan data awal|
